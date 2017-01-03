@@ -14,4 +14,4 @@ book.reload.author # => "FooManChu" (stayed the same)
 ```
 
 ## Note
-The option `:on_duplicate_key_ignore` is bypassed when `:recursive` is enabled for SQLite and Postgres imports.
+The option `:on_duplicate_key_ignore` is bypassed when `:recursive` is enabled for Postgres imports.
