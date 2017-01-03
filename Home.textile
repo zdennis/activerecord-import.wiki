@@ -32,7 +32,7 @@ Book.import books
 
 This call to import does whatever is most efficient for the underlying database adapter.  Pretty slick, eh?
 
-h2. Recursive Example (PostgreSQL / SQLite)
+h2. Recursive Example (PostgreSQL)
 
 Here's a recursive example using the @#import@ method:
 
