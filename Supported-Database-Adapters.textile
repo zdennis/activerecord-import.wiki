@@ -5,4 +5,4 @@ The following database adapter are currently supported:
 * PostgreSQL - supports core import functionality (included in activerecord-import 0.1.0 and higher)
 * SQLite3 - supports core import functionality (included in activerecord-import 0.1.0 and higher)
 
-If your adapter isn't listed here feel free to fork the project and contribute back by submitting a patch with tests. You could also open a github issue for it, but there are no guarantees I'll get to it any time soon.
+If your adapter isn't listed here, please consider creating an external gem as described in the README to provide support. If you do, feel free to update this wiki to include a link to the new adapter's repository!
