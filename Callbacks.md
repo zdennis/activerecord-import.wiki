@@ -11,3 +11,5 @@ Book.import(books)
 ```
 
 This will run before_create and before_save callbacks on each item. The `false` argument is needed to prevent after_save being run, which wouldn't make sense prior to bulk import.
+
+If importing with ActiveRecord models or if validating on import, expect the `after_initialize` callback to run for each record.
