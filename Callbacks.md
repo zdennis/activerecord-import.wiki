@@ -1,4 +1,4 @@
-Normal ActiveRecord callbacks will NOT be called when using activerecord-imports. This is because it is mass importing rows of data and doesn't necessarily have access to in-memory ActiveRecord objects. 
+ActiveRecord callbacks related to [creating](http://guides.rubyonrails.org/active_record_callbacks.html#creating-an-object), [updating](http://guides.rubyonrails.org/active_record_callbacks.html#updating-an-object), or [destroying](http://guides.rubyonrails.org/active_record_callbacks.html#destroying-an-object) records will NOT be called when using activerecord-import. This is because it is mass importing rows of data and doesn't necessarily have access to in-memory ActiveRecord objects. 
 
 If you do have a collection of in-memory ActiveRecord objects you can do something like this:
 
