@@ -60,8 +60,3 @@ Book.import [book], on_duplicate_key_update: "author = excluded.author"
 book.reload.title  # => "Book1"      (stayed the same)
 book.reload.author # => "Bob Barker" (changed)
 ```
-
-h3. Conflict with ActiveRecord uniqueness validation
-
-Don't use ActiveRecord uniqueness validator - it will make the update not happen.
-Use unique index on the database column if needed.
