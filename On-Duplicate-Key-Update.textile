@@ -2,7 +2,7 @@
 
 One big difference between MySQL and PostgreSQL support is that MySQL will handle any conflict that happens, but PostgreSQL requires that you specify which columns the conflict would occur over.
 
-If your ActiveRecord model validates the uniqueness of the column(s) used to determine whether a row conflicts with others, you should add `validate: false` to your import call, as running validation will filter out the row and prevent it from being updated.
+Note: For activerecord-import < 0.18.0, if your ActiveRecord model validates the uniqueness of the column(s) used to determine whether a row conflicts with others, you should add @validate: false@ to your import call, as running validation will filter out the row and prevent it from being updated.
 
 h2. Basic Update
 
