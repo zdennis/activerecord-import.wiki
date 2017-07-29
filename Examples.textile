@@ -32,7 +32,7 @@ Book.import values, validate: false
 Book.import values, validate: true
 
 # when not specified :validate defaults to true
-Book.import columns, values
+Book.import values
 ```
 
 h2. Import Using Hashes and Explicit Column Names
