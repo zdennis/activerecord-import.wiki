@@ -27,7 +27,7 @@ books = []
 10.times do |i| 
   books << Book.new(:name => "book #{i}")
 end
-Book.import books
+Book.import books    # or use import!
 </pre>
 
 This call to import does whatever is most efficient for the underlying database adapter.  Pretty slick, eh?
