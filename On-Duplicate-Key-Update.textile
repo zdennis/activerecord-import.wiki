@@ -64,6 +64,7 @@ book.reload.author # => "Bob Barker" (changed)
 ```
 
 h2. PostgreSQL Using constraints
+
 ```ruby
 book = Book.create! title: "Book1", author: "FooManChu", edition: 3, published_at: nil
 book.published_at = Time.now
