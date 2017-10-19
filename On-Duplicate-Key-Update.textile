@@ -76,7 +76,7 @@ execute <<-SQL
     SQL
 
 # PostgreSQL version
-Book.import [book], on_duplicate_key_update: {constraint_name: :for_upsert, columns: [:title, :author, :edition]}
+Book.import [book], on_duplicate_key_update: {constraint_name: :for_upsert, columns: [:published_at]}
 
 
 book.reload.title  # => "Book1"          (stayed the same)
