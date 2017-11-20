@@ -10,7 +10,7 @@ h3. Autoloading gem dependencies with Bundler
 Rails by default autoloads your gem dependencies (thanks to config/application.rb). When this happens you only need to make sure activerecord-import is specified as a gem dependency in your Gemfile. 
 
 <pre>
-  gem "activerecord-import"
+  gem 'activerecord-import'
 </pre>
 
 h3. Not autoloading
