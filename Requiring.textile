@@ -21,9 +21,15 @@ You might however want to load activerecord-import on your own without the help 
   gem 'activerecord-import', require: false
 </pre>
 
-This allows it be used in a more isolated fashion, impacting only the file that it is needed.
+This allows it be used in a more isolated fashion, impacting only the file that it is needed. However, if ActiveRecord has already established a database connection such as is the case with a Rails controller, some extra initialization work will be needed for activerecord-import:
 
-If your gem dependencies aren't autoloaded then simply require activerecord-import after activerecord has been loaded, ie:
+<pre>
+require 'activerecord-import'
+require 'activerecord-import/base'
+ActiveRecord::Import.load_from_connection_pool(ActiveRecord::Base.connection_pool)
+</pre>
+
+If your gem dependencies aren't autoloaded, and your script will be establishing a database connection, then simply require activerecord-import after activerecord has been loaded, ie:
 
 <pre>
 require 'active_record'
