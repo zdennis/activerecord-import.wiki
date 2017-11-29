@@ -25,7 +25,8 @@ This allows it be used in a more isolated fashion, impacting only the file that 
 
 <pre>
 require 'activerecord-import/base'
-ActiveRecord::Import.require_adapter('mysql2') # replace with the correct adapter name
+# load the appropriate database adapter (postgresql, mysql2, sqlite3, etc)
+require 'activerecord-import/active_record/adapters/postgresql_adapter'
 </pre>
 
 If your gem dependencies aren't autoloaded, and your script will be establishing a database connection, then simply require activerecord-import after activerecord has been loaded, ie:
