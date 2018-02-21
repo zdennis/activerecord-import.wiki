@@ -2,7 +2,10 @@ h2. Timestamps
 
 If you're familiar with ActiveRecord you're probably familiar with its timestamp columns: created_at, created_on, updated_at, updated_on, etc. When importing data the timestamp fields will continue to work as expected and each timestamp column will be set.
 
-Should you wish to specify yourself those columns, you may use the option @:timestamps => false@
+Should you wish to specify yourself those columns, you may use the option @:timestamps => false@.
+However, there is also possible to set just @:created_at@ in specific records. In this case despite using @:timestamps => true@ fields @:created_at@ will be updated by the gem only in those records where they equal @nil@. Same rule works for record associations when enabled the option @:recursive => true@.
+
+
 
 h2. Timezones
 
