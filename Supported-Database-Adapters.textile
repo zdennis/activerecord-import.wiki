@@ -9,7 +9,7 @@ The following database adapter are currently supported:
 
 If your adapter isn't listed here, please consider creating an external gem as described in the README to provide support. If you do, feel free to update this wiki to include a link to the new adapter's repository!
 
-To test which features are supported by your adapter, use the following methods methods on a model class:
+To test which features are supported by your adapter, use the following methods on a model class:
 * supports_import?(*args)
 * supports_on_duplicate_key_update?
 * supports_setting_primary_key_of_imported_objects?
