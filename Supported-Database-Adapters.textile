@@ -8,3 +8,8 @@ The following database adapter are currently supported:
 * SQL Server - supports core import functionality (available as an external gem: "activerecord-import-sqlserver":https://github.com/keeguon/activerecord-import-sqlserver)
 
 If your adapter isn't listed here, please consider creating an external gem as described in the README to provide support. If you do, feel free to update this wiki to include a link to the new adapter's repository!
+
+To test which features are supported by your adapter, use the following methods methods on a model class:
+* supports_import?(*args)
+* supports_on_duplicate_key_update?
+* supports_setting_primary_key_of_imported_objects?
