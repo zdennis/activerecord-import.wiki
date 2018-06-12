@@ -8,11 +8,11 @@ h2. Why activerecord-import?
 
 Because plain-vanilla, out-of-the-box ActiveRecord doesn't provide support for inserting large amounts of data efficiently. With vanilla ActiveRecord you would have to perform individual save operations on each model:
 
-<pre>
+```ruby
 10.times do |i|
   Book.create! :name => "book #{i}"
 end
-</pre> 
+```
 
 This may work fine if all you have is 10 records, but if you have hundreds, thousands, or millions of records it can turn into a nightmare. This is where activerecord-import comes into play. 
 
@@ -22,13 +22,13 @@ _To run examples on this page you'll need to first require activerecord-import, 
 
 Here's an example with equivalent behaviour using the @#import@ method:
 
-<pre>
+```ruby
 books = []
 10.times do |i| 
   books << Book.new(:name => "book #{i}")
 end
 Book.import books    # or use import!
-</pre>
+```
 
 This call to import does whatever is most efficient for the underlying database adapter.  Pretty slick, eh?
 
