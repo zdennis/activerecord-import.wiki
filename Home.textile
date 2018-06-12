@@ -38,7 +38,7 @@ Here's a recursive example using the @#import@ method:
 
 Assume that Books <code>has_many</code> Reviews
 
-<pre>
+```ruby
 books = []
 10.times do |i| 
   book = Book.new(:name => "book #{i}")
@@ -46,7 +46,7 @@ books = []
   books << book
 end
 Book.import books, recursive: true
-</pre>
+```
 
 h2. Features
 
