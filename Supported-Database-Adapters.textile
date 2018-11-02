@@ -1,3 +1,5 @@
+*NOTE: Migrating to README*
+
 The following database adapter are currently supported:
 
 * MySQL - supports core import functionality plus on duplicate key update support (included in activerecord-import 0.1.0 and higher)
