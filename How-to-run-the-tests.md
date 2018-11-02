@@ -1,4 +1,4 @@
-Migrating to README
+**NOTE: Migrating to README**
 
 CI test results are here: https://travis-ci.org/zdennis/activerecord-import/
 
