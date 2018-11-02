@@ -1,3 +1,5 @@
+*NOTE: Migrating to README*
+
 For information about requiring activerecord-import in your project please see [[Requiring]].
 
 h2. Import Using Columns and Arrays
