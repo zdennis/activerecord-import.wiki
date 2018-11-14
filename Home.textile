@@ -4,7 +4,7 @@ activerecord-import is a library for bulk inserting data using ActiveRecord.
 
 See the latest "docs":http://rubydoc.info/gems/activerecord-import/ActiveRecord/Base.
 
-The wiki has now been moved into the [README](https://github.com/zdennis/activerecord-import#activerecord-import-)
+The wiki has now been moved into the "README":https://github.com/zdennis/activerecord-import#activerecord-import
 
 h2. Why activerecord-import?
 
