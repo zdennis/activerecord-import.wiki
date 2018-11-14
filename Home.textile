@@ -6,8 +6,6 @@ See the latest "docs":http://rubydoc.info/gems/activerecord-import/ActiveRecord/
 
 The wiki has now been moved into the "README":https://github.com/zdennis/activerecord-import#activerecord-import
 
-h2. Why activerecord-import?
-
 h1. Upgrading from ar-extensions
 
 activerecord-import replaces the ar-extensions library and requires Rails 3. It provides the exact same API for importing data, but it does not include any additional ar-extensions functionality.
