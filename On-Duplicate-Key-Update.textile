@@ -1,1 +1,1 @@
-See https://github.com/zdennis/activerecord-import#duplicate-key-update
+See "https://github.com/zdennis/activerecord-import#duplicate-key-update":https://github.com/zdennis/activerecord-import#duplicate-key-update
