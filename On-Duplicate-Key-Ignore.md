@@ -1,1 +1,0 @@
-See https://github.com/zdennis/activerecord-import#duplicate-key-ignore
